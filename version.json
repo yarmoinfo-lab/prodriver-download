@@ -1,11 +1,11 @@
 {
- "versionCode": 24,
- "versionName": "0.1.24",
- "apk": "ProDriver.apk?v=24",
- "apk32": "ProDriver-arm32.apk?v=24",
+ "versionCode": 26,
+ "versionName": "0.1.26",
+ "apk": "ProDriver.apk?v=26",
+ "apk32": "ProDriver-arm32.apk?v=26",
  "notes": {
-  "ru": "Безопаснее: ProDriver больше ничего не устанавливает сам. «Обновить» открывает страницу скачивания.",
-  "en": "Safer: ProDriver no longer installs anything itself. \"Update\" opens the download page.",
-  "es": "Más seguro: ProDriver ya no instala nada por sí mismo. \"Actualizar\" abre la página de descarga."
+  "ru": "Понятнее подписи: «Доступ к экрану разрешён» вместо «ProDriver включён».",
+  "en": "Clearer labels: \"Screen access allowed\" instead of \"ProDriver is on\".",
+  "es": "Textos más claros: \"Acceso a la pantalla permitido\"."
  }
 }
