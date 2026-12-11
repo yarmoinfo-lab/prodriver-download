@@ -1,11 +1,11 @@
 {
- "versionCode": 26,
- "versionName": "0.1.26",
- "apk": "ProDriver.apk?v=26",
- "apk32": "ProDriver-arm32.apk?v=26",
+ "versionCode": 29,
+ "versionName": "0.1.29",
+ "apk": "ProDriver.apk?v=29",
+ "apk32": "ProDriver-arm32.apk?v=29",
  "notes": {
-  "ru": "Понятнее подписи: «Доступ к экрану разрешён» вместо «ProDriver включён».",
-  "en": "Clearer labels: \"Screen access allowed\" instead of \"ProDriver is on\".",
-  "es": "Textos más claros: \"Acceso a la pantalla permitido\"."
+  "ru": "Кнопка перевода в Lyft на Xiaomi, понятнее перевод мин/миль",
+  "en": "Translate button in Lyft on Xiaomi, clearer min/mi wording",
+  "es": "Botón de traducción en Lyft en Xiaomi, texto más claro"
  }
 }
