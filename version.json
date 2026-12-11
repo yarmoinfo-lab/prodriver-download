@@ -1,0 +1,11 @@
+{
+ "versionCode": 22,
+ "versionName": "0.1.22",
+ "apk": "ProDriver.apk?v=22",
+ "apk32": "ProDriver-arm32.apk?v=22",
+ "notes": {
+  "ru": "Большой выключатель вверху. Обновления прямо из приложения. Русский Uber распознаётся.",
+  "en": "Big on/off switch at the top. Updates right from the app. Uber in Russian is recognized.",
+  "es": "Interruptor grande arriba. Actualizaciones desde la app. Uber en ruso se reconoce."
+ }
+}
