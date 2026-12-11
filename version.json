@@ -1,11 +1,11 @@
 {
- "versionCode": 23,
- "versionName": "0.1.23",
- "apk": "ProDriver.apk?v=23",
- "apk32": "ProDriver-arm32.apk?v=23",
+ "versionCode": 24,
+ "versionName": "0.1.24",
+ "apk": "ProDriver.apk?v=24",
+ "apk32": "ProDriver-arm32.apk?v=24",
  "notes": {
-  "ru": "Большая кнопка «ВЫКЛЮЧИТЬ / ВКЛЮЧИТЬ» вверху приложения.",
-  "en": "Big TURN OFF / TURN ON button at the top of the app.",
-  "es": "Botón grande APAGAR / ENCENDER arriba en la app."
+  "ru": "Безопаснее: ProDriver больше ничего не устанавливает сам. «Обновить» открывает страницу скачивания.",
+  "en": "Safer: ProDriver no longer installs anything itself. \"Update\" opens the download page.",
+  "es": "Más seguro: ProDriver ya no instala nada por sí mismo. \"Actualizar\" abre la página de descarga."
  }
 }
