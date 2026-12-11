@@ -155,6 +155,8 @@ footer h3{color:var(--ink);font-size:16px;margin:18px 0 6px}
   const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   let lang = 'ru';
   try { lang = localStorage.getItem('pd-lang') || ''; } catch (e) { lang = ''; }
+  const qLang = new URLSearchParams(location.search).get('lang');
+  if (T[qLang]) lang = qLang;
   if (!T[lang]) {
     const n = (navigator.language || 'en').slice(0, 2);
     lang = T[n] ? n : 'en';
